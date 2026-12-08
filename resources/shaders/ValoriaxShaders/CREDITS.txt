@@ -1,0 +1,5 @@
+Valoriax Shaders is built on Photon Shaders by SixthSurge (Benjamin Stott).
+https://github.com/sixthsurge/photon
+
+Photon's license is included in LICENSE.txt and applies to this pack. Valoriax Shaders is
+free and is never sold or published on Modrinth or CurseForge as a standalone download.

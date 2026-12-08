@@ -1,0 +1,43 @@
+Valoriax Client License
+
+Copyright (c) 2026 Valoriax. All rights reserved.
+
+You may:
+  - Download, install and use Valoriax Client free of charge, on any computer you control.
+  - Keep copies of the installer for your own backup or offline use.
+  - Publish screenshots, recordings and streams made with it, including commercially.
+
+You may not:
+  - Sell Valoriax Client, charge for copies of it, or put it behind a paywall.
+  - Redistribute it, modified or unmodified, as your own work or under another name.
+  - Remove or alter this notice, the attributions below, or the licences of bundled components.
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+A legitimate copy of Minecraft: Java Edition is required to play. Minecraft, Java and mods are
+downloaded from their own official sources (Mojang, Eclipse Adoptium and Modrinth) and are not
+redistributed by Valoriax. Each is covered by its own terms, including the Minecraft EULA
+(https://www.minecraft.net/eula).
+
+Bundled and downloaded components keep their own licences:
+
+  - Valoriax Shaders are based on Photon Shaders, copyright (c) 2021-2025 Benjamin Stott
+    ("SixthSurge"), used under the Photon Shaders License Agreement. A copy of that agreement
+    ships beside the shader pack and must stay with it. Under its terms this pack must not be
+    sold, and must not be published on platforms that pay creators (for example Modrinth or
+    CurseForge) without SixthSurge's written permission.
+
+  - FFmpeg, used for screen recording, is downloaded on request from the FFmpeg-Builds project
+    and is covered by the GNU General Public License version 3. It is not redistributed with
+    this installer.
+
+  - Fabric Loader, and any mods you choose to install, are covered by their own licences.
+
+Some servers do not allow certain client features. You are responsible for following the rules of
+the servers you play on.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

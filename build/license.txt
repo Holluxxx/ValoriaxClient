@@ -1,0 +1,21 @@
+VALORIAX CLIENT - END USER NOTICE
+
+Valoriax Client is a launcher for Minecraft: Java Edition.
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+You need a legitimate copy of Minecraft: Java Edition to play online. Valoriax downloads the game,
+Java and mods directly from their official sources (Mojang, Eclipse Adoptium and Modrinth) and does
+not redistribute them. Each of those is covered by its own license and terms, including the
+Minecraft EULA (https://www.minecraft.net/eula).
+
+Valoriax signs you in through Microsoft's own sign-in page and never sees your password. Sign-in
+tokens are stored encrypted on this computer only.
+
+Some servers do not allow certain client features (for example Freelook). You are responsible for
+following the rules of the servers you play on.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE AUTHORS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+By clicking "I Agree" you accept these terms.
